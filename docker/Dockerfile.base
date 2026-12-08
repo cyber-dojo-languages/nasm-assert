@@ -1,2 +1,5 @@
 FROM ghcr.io/cyber-dojo-languages/nasm:72d76d4@sha256:4f162132a162e94a6da09b2440cc80759f61c2cc312ab2c06366ca9fcebd4fb1
 LABEL maintainer=jon@jaggersoft.com
+
+COPY install.sh .
+RUN ./install.sh && rm ./install.sh
